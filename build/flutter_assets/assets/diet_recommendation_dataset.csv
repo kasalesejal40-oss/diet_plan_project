@@ -1,0 +1,18 @@
+dish_id,dish_name,meal_type,diet_type,goal,disease,bmi_min,bmi_max,calories_kcal,protein_g,carbs_g,fat_g,fiber_g
+1,Vegetable Poha,Breakfast,Vegetarian,Maintain,None,18.5,24.9,250,7,45,6,4
+2,Oats Porridge with Seeds,Breakfast,Vegan,Weight Loss,Diabetes,25,40,220,8,30,5,6
+3,Paneer Paratha,Breakfast,Vegetarian,Weight Gain,None,16,18.4,420,18,48,18,5
+4,Idli with Sambar,Breakfast,Vegetarian,Maintain,Heart Disease,18.5,24.9,300,10,52,5,7
+5,Boiled Eggs with Toast,Breakfast,Non-Vegetarian,Weight Loss,None,25,40,280,18,22,10,3
+6,Upma with Vegetables,Breakfast,Vegetarian,Maintain,Blood Pressure,18.5,24.9,260,7,40,6,5
+
+7,Multigrain Roti with Lauki Sabzi,Lunch,Vegetarian,Weight Loss,Diabetes,25,40,320,12,48,8,9
+8,Brown Rice with Dal,Lunch,Vegan,Maintain,None,18.5,24.9,380,14,60,6,10
+9,Chicken Curry with Brown Rice,Lunch,Non-Vegetarian,Weight Gain,None,16,18.4,520,35,55,18,5
+10,Quinoa Khichdi,Lunch,Vegan,Weight Loss,PCOS,25,40,340,15,45,9,8
+11,Vegetable Thali,Lunch,Vegetarian,Maintain,Thyroid,18.5,24.9,420,16,62,12,9
+12,Fish Curry with Steamed Rice,Lunch,Non-Vegetarian,Maintain,Heart Disease,18.5,24.9,460,32,48,14,4
+
+13,Vegetable Soup with Roti,Dinner,Vegan,Weight Loss,None,25,40,280,9,35,6,7
+14,Paneer Bhurji with Roti,Dinner,Vegetarian,Weight Gain,None,16,18.4,480,28,40,20,4
+15,Grilled Chicken with Veggies,Dinner,Non-Vegetarian,Weight Loss,None,25,40,350,38,20,10,6

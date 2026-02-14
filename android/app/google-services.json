@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864070112846",
+    "project_id": "diet-p",
+    "storage_bucket": "diet-p.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864070112846:android:820d8869dc7a30f635151f",
+        "android_client_info": {
+          "package_name": "com.example.sezz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCc495bjkpgy7dFpjbB97OZyFpnhBRRK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

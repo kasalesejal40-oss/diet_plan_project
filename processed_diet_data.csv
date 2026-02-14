@@ -1,0 +1,153 @@
+Dish_ID,Dish_Name,Meal_Type,Serving_Size,Calories_kcal,Protein_g,Carbs_g,Fats_g,Fiber_g,Diet_Goal,Suitable_For_Disease,BMI_Min,BMI_Max,Gender,Diet_Type,Disease_Flu,Disease_Gut,Disease_Heart,Disease_Diabetes,Disease_PCOS,Disease_Cold
+1,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+2,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+3,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+4,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+5,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+6,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+7,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+8,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+9,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+10,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+11,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+12,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+13,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+14,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+15,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+16,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+17,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+18,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+19,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+20,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+21,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+22,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+23,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+24,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+25,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+26,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+27,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+28,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+29,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+30,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+31,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+32,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+33,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+34,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+35,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+36,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+37,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+38,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+39,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+40,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+41,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+42,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+43,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+44,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+45,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+46,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+47,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+48,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+49,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+50,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+51,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+52,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+53,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+54,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+55,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+56,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+57,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+58,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+59,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+60,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+61,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+62,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+63,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+64,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+65,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+66,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+67,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+68,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+69,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+70,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+71,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+72,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+73,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+74,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+75,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+76,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+77,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+78,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+79,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+80,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+81,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+82,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+83,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+84,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+85,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+86,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+87,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+88,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+89,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+90,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+91,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+92,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+93,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+94,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+95,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+96,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+97,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+98,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+99,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+100,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+101,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+102,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+103,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+104,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+105,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+106,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+107,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+108,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+109,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+110,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+111,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+112,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+113,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+114,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+115,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+116,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+117,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+118,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+119,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+120,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+121,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+122,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+123,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+124,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+125,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+126,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+127,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+128,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+129,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+130,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+131,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+132,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+133,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
+134,Idli,Breakfast,2,160,6,32,2,3,Maintain,"Diabetes,Heart",18.5,24.9,Both,Veg,0,0,1,1,0,0
+135,Dosa,Breakfast,1,220,7,35,6,2,Weight Gain,None,18.5,29.9,Both,Veg,0,0,0,0,0,0
+136,Poha,Breakfast,1,250,6,45,5,3,Weight Loss,Diabetes,23.0,29.9,Both,Veg,0,0,0,1,0,0
+137,Upma,Breakfast,1,270,7,40,7,4,Maintain,Heart,18.5,29.9,Both,Veg,0,0,1,0,0,0
+138,Vegetable Omelette,Breakfast,1,210,14,4,16,1,Weight Loss,None,23.0,34.9,Both,Non-Veg,0,0,0,0,0,0
+139,Besan Chilla,Breakfast,2,260,12,30,8,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+140,Sprouts Salad,Breakfast,1,180,14,22,3,6,Weight Loss,"Diabetes,PCOS",23.0,40.0,Both,Vegan,0,0,0,1,1,0
+141,Dal Tadka,Lunch,1,280,14,30,10,6,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+142,Rajma Curry,Lunch,1,300,15,40,6,8,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+143,Chole,Lunch,1,320,15,45,7,10,Maintain,Diabetes,18.5,29.9,Both,Veg,0,0,0,1,0,0
+144,Paneer Butter Masala,Lunch,1,420,18,20,32,2,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+145,Grilled Chicken,Lunch,1,350,32,5,22,0,Weight Loss,Diabetes,23.0,40.0,Both,Non-Veg,0,0,0,1,0,0
+146,Fish Curry,Lunch,1,330,28,8,20,0,Maintain,Heart,18.5,29.9,Both,Non-Veg,0,0,1,0,0,0
+147,Vegetable Khichdi,Lunch,1,290,11,38,6,5,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+148,Roti + Veg Sabzi,Dinner,2,310,10,45,6,7,Weight Loss,Diabetes,23.0,34.9,Both,Veg,0,0,0,1,0,0
+149,Grilled Paneer,Dinner,1,360,22,8,28,1,Weight Gain,None,18.5,24.9,Both,Veg,0,0,0,0,0,0
+150,Chicken Soup,Dinner,1,220,20,6,8,1,Weight Loss,"Cold,Flu",23.0,40.0,Both,Non-Veg,1,0,0,0,0,1
+151,Vegetable Stir Fry,Dinner,1,200,6,22,8,6,Weight Loss,"Diabetes,Heart",23.0,40.0,Both,Vegan,0,0,1,1,0,0
+152,Curd Rice,Dinner,1,260,8,40,6,1,Maintain,Gut,18.5,29.9,Both,Veg,0,1,0,0,0,0
